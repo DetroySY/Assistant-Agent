@@ -1,0 +1,15 @@
+# Environment
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Chroma DB
+chroma_db/
+
+# Logs
+*.log
